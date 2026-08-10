@@ -1,0 +1,173 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image: url('bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: "Outfit";
+    position: relative;
+    overflow: hidden;
+}
+
+
+#title {
+    text-align: center;
+    font-size: clamp(2em, 5vw, 3.5em);
+   margin: 40px auto 60vh;
+    max-width: 700px;
+    
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+     
+    
+}
+
+#generateBtn {
+    background-color: rgb(99, 89, 167);
+    font-size: clamp(1em, 2.5vw, 1.5em);
+    color: azure;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+
+    padding: 10px 25px;
+    border: none;
+margin-bottom: 0%;
+}
+
+
+#generateBtn:hover {
+    background-color: rgb(62, 52, 126);
+}
+
+
+.images {
+   position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+
+}
+
+
+.sticker {
+    position: absolute;
+    width: clamp(60px, 10vw, 150px);
+    height: auto;
+}
+
+
+#kiss {
+     top: 0%;
+    right: 5%;
+     width: 180px;
+      animation: pulse 4s infinite;
+}
+    @keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.1); } 
+  100% { transform: scale(1); }   
+}
+#ball{
+    bottom: 8%;
+    left : 5%;
+     animation: pulse 4s infinite;
+}
+    @keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.1); } 
+  100% { transform: scale(1); }   
+}
+#sign{
+    bottom: 7%;
+    right: 7%;
+     animation: pulse 4s infinite;
+}
+    @keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.1); } 
+  100% { transform: scale(1); }   
+
+}
+#star{
+    top: 0%;
+    left: 5%;
+     animation: pulse 4s infinite;
+}
+    @keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.1); } 
+  100% { transform: scale(1); }   
+}
+.hobby{
+      position: relative;
+    bottom: 30vh;
+}
+#hobby{
+      text-align: center;
+    font-size: 1.5em;
+    margin: 0;
+    min-height: 0;
+}
+@media (max-width: 600px) {
+
+    #title {
+        font-size: 2em;
+        margin-top: 15px;
+    }
+
+    .skill {
+        top: 20%;
+        width: 100%;
+    }
+
+    #skill {
+        font-size: 1.2em;
+        padding: 0 20px;
+    }
+
+    .buttons {
+        transform: translateY(40px);
+    }
+
+    #generateBtn {
+        font-size: 1.1em;
+        padding: 8px 20px;
+    }
+
+    .sticker {
+        width: 70px;
+    }
+
+    #kiss {
+        width: 110px;
+        top: 0%;
+        right: 5%;
+    }
+
+    #star {
+        top: 0%;
+        left: 3%;
+    }
+
+    #ball {
+        bottom: 20%;
+        left: 3%;
+    }
+
+    #sign {
+        bottom: 20%;
+        right: 3%;
+    }
+}
